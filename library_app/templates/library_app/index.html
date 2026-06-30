@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <table border="2px" cellpadding="10px">
+        <tr>
+            <th>Name</th>
+            <th>Writer</th>
+            <th>Quantity</th>
+            <th>Color</th>
+        </tr>
+        {% for i in a%}
+        <tr>
+            <td>{{i.name}}</td>
+            <td>{{i.writer}}</td>
+            <td>{{i.quantity}}</td>
+            <td>{{i.Color}}</td>
+        </tr>
+        {% endfor%}
+    </table>
+</body>
+
+</html>
